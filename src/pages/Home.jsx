@@ -8,7 +8,11 @@ const Home = () => {
     handleSubmit,
     setError,
     formState: { errors, isSubmitting },
-  } = useForm();
+  } = useForm({
+    defaultValues: {
+      email: "test@gmail.com",
+    },
+  });
 
   const [backendBlocked, setBackendBlocked] = useState(false);
 
@@ -32,7 +36,7 @@ const Home = () => {
     <div className="min-h-[95svh] bg-slate-950 flex flex-col items-center justify-center p-6 text-white">
       <div className="w-full sm:max-w-3xl bg-slate-900 rounded-2xl p-8 shadow-xl backdrop-blur-md">
         <h1 className="text-2xl sm:text-3xl font-bold text-indigo-400 text-center mb-6">
-          React Hook Form Demo
+          React Hook Form <span className="text-slate-400">+</span> Resolvers <span className="text-slate-400">+</span> Zod
         </h1>
         <div className="flex justify-end items-center text-xl text-slate-400 gap-2 mb-6">
           {backendBlocked ? "Backend Blocked" : "Backend Linked"}
@@ -162,7 +166,7 @@ const Home = () => {
             </label>
             <input
               type="password"
-              placeholder="Enter your password"
+              placeholder="Create a password"
               className={`p-2 rounded-lg bg-slate-800 border border-slate-700 focus:outline-none focus:ring-2 ${
                 errors.password ? "focus:ring-red-400" : "focus:ring-indigo-500"
               }`}

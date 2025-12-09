@@ -1,16 +1,64 @@
-# React + Vite
+# React Hook Form Examples
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A comprehensive collection of form handling examples using React Hook Form, a performant and flexible library for building forms in React with minimal re-renders.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Core Features**
+  - Built-in form validation
+  - Uncontrolled components with refs
+  - Minimal re-renders
+  - Support for complex forms with nested fields
+  - Integration with UI libraries
 
-## React Compiler
+- **Validation & Error Handling**
+  - Built-in validation rules
+  - Custom validation functions
+  - Asynchronous validation
+  - Error messages and states
+  - Form submission states (loading, success, error)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **UI/UX Enhancements**
+  - Real-time validation
+  - Debounced input handling
+  - Responsive design with Tailwind CSS
+  - Beautiful toast notifications with React Hot Toast
+  - Form persistence
 
-## Expanding the ESLint configuration
+## 📦 Dependencies
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React 19
+- React Hook Form 7.65.0+
+- Tailwind CSS 4.1.16+
+- React Hot Toast 2.6.0+
+- React Router 7.9.4+
+- Lucide React Icons
+
+## 🏗️ Project Structure
+
+```
+src/
+├── components/      # Reusable form components
+├── forms/          # Form implementations
+│   ├── basic/      # Basic form examples
+│   ├── advanced/   # Advanced form patterns
+│   └── validation/ # Form validation examples
+├── hooks/          # Custom hooks
+├── utils/          # Utility functions
+└── App.jsx         # Main application component
+```
+
+## 📝 Available Scripts
+
+- `npm run dev` - Start development server
+- `npm run build` - Build for production
+- `npm run preview` - Preview production build
+- `npm run lint` - Run ESLint
+
+## Website
+
+- [React Hook Form 101](https://react-hook-form-101.vercel.app/)
+
+## 🤝 Contributing
+
+Contributions are welcome! Please feel free to submit a Pull Request.
